@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nexus Studio: many AI agents, one place</title>
+<meta name="description" content="Nexus Studio: a Windows workspace with several AI agents in parallel, terminal, preview, plain-language Git, a secrets vault, themes and multiple Claude accounts side by side.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="Nexus Studio">
+<meta property="og:description" content="Many AI agents, one place. For Windows.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://agentecode.github.io/nexus-studio-site/assets/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#"><img src="assets/logo.png" alt="" width="34" height="34">Nexus Studio</a>
+    <nav>
+      <a href="#recursos">Features</a>
+      <a href="#temas">Themes</a>
+      <a href="#fluxo">How it works</a>
+      <a class="btn primary" href="#download">Download</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <span class="eyebrow">For Windows</span>
+    <h1>Many AI agents, <span>one place</span></h1>
+    <p class="lead">Chat with Claude, follow what it changes in your project, see the result and commit to Git, without leaving the window. Use more than one account and let helpers work in parallel.</p>
+    <div class="cta">
+      <a class="btn primary" href="#download" id="cta-baixar">Download for Windows</a>
+      <a class="btn ghost" href="#recursos">See the features</a>
+    </div>
+    <p class="note" id="nota-versao">Windows 10 or later, 64-bit</p>
+    <div class="shot"><img src="assets/screenshots/app.webp" alt="Nexus Studio with a conversation, the terminal beside it and the session list" width="1800" height="1125"></div>
+  </div>
+
+  <section id="recursos">
+    <div class="wrap">
+      <div class="sec-head"><h2>Everything day-to-day work with agents needs</h2><p>Built for people who use AI on real projects, without memorizing commands.</p></div>
+
+      <div class="rec">
+        <div class="rec-txt">
+          <span class="tag">Chat</span>
+          <h3>Every agent action, in plain sight</h3>
+          <p>Real-time answers with full formatting. Every file created and every command run shows up as a card you can open.</p>
+          <ul><li>Manual, Accept edits, Plan and Auto modes</li><li>Model and effort per session</li><li>Nothing that changes your project runs without your permission, unless you pick Auto mode</li></ul>
+        </div>
+        <div class="moldura"><img src="assets/screenshots/tools.webp" alt="Conversation with cards for agent actions: create a file and run in the terminal" loading="lazy" width="1800" height="1125"></div>
+      </div>
+
+      <div class="rec inv">
+        <div class="rec-txt">
+          <span class="tag">Terminal</span>
+          <h3>Your own terminal, inside the session</h3>
+          <p>Each session has its own PowerShell, in the project folder. If you use PowerShell 7 with oh-my-posh and a Nerd Font, the prompt looks the way you set it up.</p>
+          <ul><li>Colors that follow the chosen theme</li><li>Configurable font</li><li>The agent runs commands in the same terminal you see</li></ul>
+        </div>
+        <div class="moldura"><img src="assets/screenshots/app.webp" alt="Terminal beside the conversation, running tests" loading="lazy" width="1800" height="1125"></div>
+      </div>
+
+      <div class="rec">
+        <div class="rec-txt">
+          <span class="tag">Preview</span>
+          <h3>See the page next to the chat</h3>
+          <p>HTML pages open on their own in an isolated environment, with zoom and screen sizes so you can check the result while the agent works.</p>
+          <ul><li>.md documents render formatted with one click</li><li>Phone, tablet and desktop sizes</li></ul>
+        </div>
+        <div class="moldura"><img src="assets/screenshots/preview.webp" alt="Preview of an online store next to the conversation" loading="lazy" width="1800" height="1125"></div>
+      </div>
+
+      <div class="rec inv">
+        <div class="rec-txt">
+          <span class="tag">Git</span>
+          <h3>Plain-language Git</h3>
+          <p>See what changed, commit, push and pull with clear messages. The agent can write the commit message, and you can open a session in its own worktree to keep your project tidy.</p>
+          <ul><li>Changes, branches and worktrees in one panel</li><li>Ask the agent for a review before committing</li></ul>
+        </div>
+        <div class="moldura"><img src="assets/screenshots/git.webp" alt="Git panel with changes, branches and worktrees" loading="lazy" width="1800" height="1125"></div>
+      </div>
+
+      <div class="rec">
+        <div class="rec-txt">
+          <span class="tag">Brain</span>
+          <h3>A memory for your project</h3>
+          <p>Linked notes and a task board, kept as plain files inside the project folder. Whoever arrives later, person or agent, understands what was decided and what is left.</p>
+          <ul><li>Board with Ideas, To do, In progress, Testing and Done</li><li>The files are yours: they open in any editor</li></ul>
+        </div>
+        <div class="moldura"><img src="assets/screenshots/brain.webp" alt="Brain task board" loading="lazy" width="1800" height="1125"></div>
+      </div>
+
+      <div class="rec inv">
+        <div class="rec-txt">
+          <span class="tag">Files</span>
+          <h3>Your project files at hand</h3>
+          <p>Browse folders, open a formatted document and zoom, without switching programs.</p>
+        </div>
+        <div class="moldura"><img src="assets/screenshots/files.webp" alt="Files panel with a README open" loading="lazy" width="1800" height="1125"></div>
+      </div>
+
+      <div class="cards">
+        <div class="card"><span class="ic">👥</span><h3>Multiple accounts side by side</h3><p>Each session uses the account you choose, with a color to tell them apart. Plan usage and context are always in view.</p></div>
+        <div class="card"><span class="ic">🔑</span><h3>Secrets vault</h3><p>Keys encrypted by Windows and released per project. The agent uses the value without ever seeing it, and it never shows in the chat.</p></div>
+        <div class="card"><span class="ic">🤝</span><h3>Boss and workers</h3><p>A main agent splits the work among helpers in separate worktrees and only counts what was verified on disk as done.</p></div>
+        <div class="card"><span class="ic">⚡</span><h3>Connectors</h3><p>Plug in external tools (Notion, Slack, Jira and more) per project. The agent asks before each use.</p></div>
+        <div class="card"><span class="ic">☁️</span><h3>Sync through GitHub</h3><p>Keep your theme, your custom themes and preferences in a secret Gist and take them to another computer. Accounts, vault and conversations never leave the machine.</p></div>
+        <div class="card"><span class="ic">🔄</span><h3>Automatic updates</h3><p>The app tells you about new versions, downloads them, checks integrity and installs on restart.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="temas">
+    <div class="wrap">
+      <div class="sec-head"><h2>Your way: 18 themes and your own</h2><p>Everforest, Claude, Dracula, Tokyo Night, Catppuccin, Solarized, GitHub, Nord and more, in dark and light versions. Create your own by picking a few colors, or import a file.</p></div>
+      <div class="abas-tema" role="tablist" id="abas-tema">
+        <button role="tab" aria-selected="true" data-t="everforest">Everforest</button>
+        <button role="tab" aria-selected="false" data-t="everforest-clean">Everforest clean</button>
+        <button role="tab" aria-selected="false" data-t="claude">Claude</button>
+        <button role="tab" aria-selected="false" data-t="dracula">Dracula</button>
+        <button role="tab" aria-selected="false" data-t="tokyo-night">Tokyo Night</button>
+        <button role="tab" aria-selected="false" data-t="catppuccin">Catppuccin</button>
+        <button role="tab" aria-selected="false" data-t="nord">Nord</button>
+        <button role="tab" aria-selected="false" data-t="github-claro">GitHub light</button>
+        <button role="tab" aria-selected="false" data-t="solarized-claro">Solarized light</button>
+        <button role="tab" aria-selected="false" data-t="escuro">Nexus</button>
+      </div>
+      <div class="moldura" id="vitrine-tema"><img id="img-tema" src="assets/screenshots/tema-everforest.webp" alt="Nexus Studio in the Everforest theme" width="1500" height="938"></div>
+    </div>
+  </section>
+
+  <section id="fluxo">
+    <div class="wrap">
+      <div class="sec-head"><h2>From request to result, in one place</h2></div>
+      <div class="trio">
+        <div><h3>1. Ask</h3><p>Pick the project folder, open a session and describe what you need. Drag in images or mention files with @.</p></div>
+        <div><h3>2. Follow along</h3><p>See every file created and every command run. Nothing that changes the project runs without your approval, unless you choose Auto mode.</p></div>
+        <div><h3>3. Review and commit</h3><p>Open the preview, review what changed and commit to Git with a message the agent can write for you.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="final alt" id="download">
+    <div class="wrap">
+      <div class="sec-head"><h2>Get started</h2></div>
+      <p class="lead">The Windows installer is on the GitHub Releases page.</p>
+      <a class="btn primary" id="btn-download" href="https://github.com/agentecode/nexus-studio-site/releases/latest">Download Nexus Studio</a>
+      <p class="req" id="info-versao">Windows 10 or later, 64-bit. You need Claude Code installed and a Claude account.</p>
+
+      <div class="help">
+        <h3>Installing for the first time?</h3>
+        <ol>
+          <li><b>Download the installer</b> with the button above and open the file.</li>
+          <li><b>If Windows shows "Windows protected your PC":</b> click <b>More info</b> and then <b>Run anyway</b>. This warning is common for new programs that do not yet have a publisher code signature, and it does not mean there is anything wrong with the file.</li>
+          <li><b>Follow the installer</b>. When it finishes, open Nexus Studio from the Start menu.</li>
+          <li><b>Sign in</b> under "Contas" (Accounts, bottom left). The app opens your browser so you can authorize.</li>
+        </ol>
+        <details>
+          <summary>Want to verify the file? (optional)</summary>
+          <p>Each release includes a <code>.sha256</code> file next to the installer, on the Release page. To check, open PowerShell in the file folder and run:</p>
+          <div class="code"><button type="button" class="copy">Copiar</button><pre>Get-FileHash .\Nexus-Studio-Setup-VERSAO.exe -Algorithm SHA256</pre></div>
+          <p>Compare the result with the code in the <code>.sha256</code> file. If they match, the file is the original, unchanged.</p>
+        </details>
+        <details>
+          <summary>Does the installed app update itself?</summary>
+          <p>Yes. It looks for new versions on launch and every 24 hours, downloads in the background, checks the SHA-256 and asks you to restart. You can switch to "only when I ask" or turn it off by clicking the version at the bottom left.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">Nexus Studio · Eficaz · Made for Windows</div></footer>
+
+<script>
+(function () {
+  // Theme showcase
+  var nomes = { 'everforest': 'Everforest', 'everforest-clean': 'Everforest clean', 'claude': 'Claude', 'dracula': 'Dracula', 'tokyo-night': 'Tokyo Night', 'catppuccin': 'Catppuccin', 'nord': 'Nord', 'github-claro': 'GitHub light', 'solarized-claro': 'Solarized light', 'escuro': 'Nexus' };
+  var img = document.getElementById('img-tema');
+  document.querySelectorAll('#abas-tema button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      document.querySelectorAll('#abas-tema button').forEach(function (x) { x.setAttribute('aria-selected', x === b ? 'true' : 'false'); });
+      img.src = 'assets/screenshots/tema-' + b.dataset.t + '.webp';
+      img.alt = 'Nexus Studio in the ' + nomes[b.dataset.t] + ' theme';
+    });
+  });
+
+  // Download button: points straight to the latest Release installer (falls back to the Releases page if the lookup fails).
+  var repo = 'agentecode/nexus-studio-site';
+  fetch('https://api.github.com/repos/' + repo + '/releases/latest', { headers: { Accept: 'application/vnd.github+json' } })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (rel) {
+      if (!rel || !rel.assets) return;
+      var a = rel.assets.filter(function (x) { return /^Nexus-Studio-Setup-.*\.exe$/i.test(x.name); })[0];
+      if (!a) return;
+      var v = (rel.tag_name || '').replace(/^v/, '');
+      document.getElementById('btn-download').href = a.browser_download_url;
+      document.getElementById('cta-baixar').href = a.browser_download_url;
+      document.getElementById('nota-versao').textContent = 'Version ' + v + ' · Windows 10 or later, 64-bit';
+      document.getElementById('info-versao').textContent = 'Version ' + v + ' (' + (a.size / 1048576).toFixed(0) + ' MB). Windows 10 or later, 64-bit. You need Claude Code installed and a Claude account.';
+    })
+    .catch(function () {});
+  document.querySelectorAll('.copy').forEach(function (b) {
+    b.addEventListener('click', function () {
+      navigator.clipboard.writeText(b.parentElement.querySelector('pre').textContent).then(function () {
+        b.textContent = 'Copiado'; setTimeout(function () { b.textContent = 'Copiar'; }, 1500);
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
