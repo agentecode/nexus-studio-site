@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tutorial · Nexus Studio</title>
+<meta name="description" content="Step-by-step tutorial for every Nexus Studio feature: chat, modes, terminal, Git, Note, Brain, Boss, connectors, vault, themes and more.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="Tutorial · Nexus Studio">
+<meta property="og:description" content="Step-by-step tutorial for every Nexus Studio feature: chat, modes, terminal, Git, Note, Brain, Boss, connectors, vault, themes and more.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://agentecode.github.io/nexus-studio-site/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/logo.png" alt="" width="34" height="34">Nexus Studio</a>
+    <nav>
+      <a href="index.html#recursos">Features</a>
+      <a href="index.html#temas">Themes</a>
+      <a href="tutorial.html" class="on">Tutorial</a>
+      <a href="shortcuts.html">Shortcuts</a>
+      <a class="btn primary" href="index.html#download">Download</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="pg-head">
+    <span class="eyebrow">Tutorial</span>
+    <h1>Learn Nexus Studio, one feature at a time</h1>
+    <p>A guided tour of every panel, with screenshots from a demo project. Jump to what you need, or read it top to bottom.</p>
+    <p class="note langnote">The app's interface is currently in Portuguese. Buttons are named in English here, followed by the on-screen label like this: <span class="ui">Contas</span>.</p>
+  </div>
+
+  <div class="wrap doc">
+    <aside class="toc" aria-label="Contents">
+      <b>Start here</b>
+      <a href="#start">Install and first session</a>
+      <a href="#tour">Tour of the window</a>
+      <b>Talk to the agent</b>
+      <a href="#chat">Chat and agent actions</a>
+      <a href="#modes">Modes and permissions</a>
+      <a href="#commands">Slash commands</a>
+      <a href="#projects">Projects and sessions</a>
+      <b>Work on the project</b>
+      <a href="#terminal">Terminal</a>
+      <a href="#files">Files and Documents</a>
+      <a href="#preview">Preview and Browser</a>
+      <a href="#git">Git and worktrees</a>
+      <b>Think and organize</b>
+      <a href="#note">Note</a>
+      <a href="#brain">Brain</a>
+      <b>Go further</b>
+      <a href="#boss">Boss and workers</a>
+      <a href="#connectors">Connectors</a>
+      <a href="#vault">Secrets vault</a>
+      <b>Make it yours</b>
+      <a href="#accounts">Accounts and usage</a>
+      <a href="#themes">Themes and settings</a>
+      <a href="#sync">Sync with GitHub</a>
+      <a href="#updates">Updates</a>
+      <a href="shortcuts.html">Keyboard shortcuts →</a>
+    </aside>
+
+    <div class="doc-body">
+
+      <section id="start">
+        <span class="sub">Start here</span>
+        <h2>Install and first session</h2>
+        <p>Nexus Studio is a Windows desktop app that puts several AI agents, a terminal, a preview, Git and your project notes in one window. It uses <b>Claude Code</b> and your own Claude account, so you need both before you begin.</p>
+        <ol>
+          <li><b>Download</b> the installer from the <a href="index.html#download">download section</a> and open it. If Windows shows “Windows protected your PC”, click <b>More info</b> and then <b>Run anyway</b>: new programs without a paid publisher signature always trigger this warning.</li>
+          <li><b>Open Nexus Studio</b> from the Start menu.</li>
+          <li><b>Sign in.</b> Click <b>Accounts</b> <span class="ui">Contas</span> at the bottom left and choose to sign in. The app opens your browser so you can authorize your Claude account. It never asks for an API key.</li>
+          <li><b>Add a project folder.</b> Click <b>+</b> next to <span class="ui">Pastas</span> (Folders) in the sidebar and pick the folder you want the agent to work in.</li>
+          <li><b>Start a session</b> with <b>New session</b> <span class="ui">Nova sessão</span> (or <kbd>Ctrl</kbd><i>+</i><kbd>T</kbd>) and describe what you need.</li>
+        </ol>
+        <div class="callout"><p>Nothing that changes your project runs without your approval, unless you choose <b>Auto</b> mode. See <a href="#modes">Modes and permissions</a>.</p></div>
+      </section>
+
+      <section id="tour">
+        <span class="sub">Start here</span>
+        <h2>Tour of the window</h2>
+        <figure>
+          <div class="moldura"><img src="assets/tutorial/app-chat.webp" alt="Nexus Studio showing the sidebar, a conversation and the terminal" width="1600" height="1000"></div>
+          <figcaption>Sidebar on the left, the conversation in the middle, a tool panel on the right.</figcaption>
+        </figure>
+        <ul>
+          <li><b>Sidebar:</b> your project folders and their sessions. At the bottom: <span class="ui">Contas</span> (Accounts), <span class="ui">Atalhos</span> (Shortcuts), <span class="ui">Configurações</span> (Settings), <span class="ui">Sincronizar</span> (Sync), <span class="ui">Temas</span> (Themes) and the update check. Hide it with <kbd>Ctrl</kbd><i>+</i><kbd>B</kbd>.</li>
+          <li><b>Chat:</b> where you talk to the agent and see every action it takes.</li>
+          <li><b>Right-hand panel:</b> one tool at a time. The buttons at the top switch between them: Terminal, Browser, Preview, Boss, Git, Connectors, Vault, Note, Brain, Files and Documents. Drag a button to reorder them. Hide the panel with <kbd>Ctrl</kbd><i>+</i><kbd>J</kbd>.</li>
+          <li><b>Title bar:</b> shows the project and the session name. Click the project name to <a href="#projects">switch projects</a>.</li>
+        </ul>
+      </section>
+
+      <section id="chat">
+        <span class="sub">Talk to the agent</span>
+        <h2>Chat and agent actions</h2>
+        <p>Answers stream in as they are written, with full formatting: headings, lists, tables, code blocks and quotes.</p>
+        <figure>
+          <div class="moldura"><img src="assets/tutorial/chat-review.webp" alt="A code review answer with a table and a code block" loading="lazy" width="1600" height="1000"></div>
+          <figcaption>A code review with a table and a code block.</figcaption>
+        </figure>
+        <h3>Every action is a card</h3>
+        <p>When the agent creates a file or runs a command, a card appears under <b>tool calls</b>. Click the group to expand it and use <b>Details</b> <span class="ui">Detalhes</span> to see exactly what was done.</p>
+        <figure>
+          <div class="moldura"><img src="assets/tutorial/toolcalls.webp" alt="Two expanded tool call cards: create file and run in terminal" loading="lazy" width="1600" height="1000"></div>
+        </figure>
+        <h3>Give the agent more to work with</h3>
+        <ul>
+          <li><b>Mention files</b> by typing <code>@</code> and picking from the list.</li>
+          <li><b>Attach images</b> by pasting (<kbd>Ctrl</kbd><i>+</i><kbd>V</kbd>), dragging them in, or using the <b>+</b> button: up to 5 images, 5 MB each.</li>
+          <li><b>Click a file path</b> in an answer to open it in <a href="#files">Documents</a>. <kbd>Ctrl</kbd><i>+</i>click shows it in Explorer.</li>
+          <li><b>Queue a message</b> while the agent is working: <kbd>Enter</kbd> sends it right away, <kbd>Ctrl</kbd><i>+</i><kbd>Enter</kbd> puts it in line.</li>
+        </ul>
+      </section>
+
+      <section id="modes">
+        <span class="sub">Talk to the agent</span>
+        <h2>Modes and permissions</h2>
+        <p>The mode decides how much the agent may do on its own. Click the mode button under the message box, or press <kbd>Shift</kbd><i>+</i><kbd>Tab</kbd> to cycle through them.</p>
+        <figure>
+          <div class="moldura"><img src="assets/tutorial/modes.webp" alt="Mode menu with Manual, Accept edits, Plan and Auto, plus the effort slider" loading="lazy" width="1600" height="1000"></div>
+        </figure>
+        <table>
+          <tr><th>Mode</th><th>What happens</th></tr>
+          <tr><td><b>Manual</b></td><td>Asks before editing files and before running commands.</td></tr>
+          <tr><td><b>Accept edits</b> <span class="ui">Editar</span></td><td>Edits project files without asking. Commands still ask.</td></tr>
+          <tr><td><b>Plan</b> <span class="ui">Plano</span></td><td>Explores and presents a plan before touching anything.</td></tr>
+          <tr><td><b>Auto</b></td><td>Runs low-risk actions by itself, blocks the dangerous ones and asks about the rest.</td></tr>
+        </table>
+        <p>In the same menu, the <b>Effort</b> <span class="ui">Esforço</span> slider sets how hard the agent thinks. The chip at the bottom shows the <b>model</b> for this session.</p>
+        <h3>Approving an action</h3>
+        <p>In Manual mode, each risky step stops on a card. <b>Allow</b> <span class="ui">Permitir</span> runs it and <b>Deny</b> <span class="ui">Negar</span> refuses. Open <b>Details</b> first if you want to inspect it.</p>
+        <figure>
+          <div class="moldura"><img src="assets/tutorial/permission.webp" alt="A permission card asking to create src/discount.js with Allow and Deny buttons" loading="lazy" width="1600" height="1000"></div>
+          <figcaption>The agent is waiting for you to allow “create file”.</figcaption>
+        </figure>
+      </section>
+
+      <section id="commands">
+        <span class="sub">Talk to the agent</span>
+        <h2>Slash commands</h2>
+        <p>Type <code>/</code> in the message box (or click the <b>/</b> button) to open the command menu. Use <kbd>↑</kbd> <kbd>↓</kbd> to choose and <kbd>Enter</kbd> or <kbd>Tab</kbd> to run.</p>
+        <figure>
+          <div class="moldura"><img src="assets/tutorial/slash.webp" alt="The slash command menu listing plan, manual, editar, auto, opus, sonnet and more" loading="lazy" width="1600" height="1000"></div>
+        </figure>
+        <table>
+          <tr><th>Command</th><th>What it does</th></tr>
+          <tr><td><code>/plan</code> <code>/manual</code> <code>/editar</code> <code>/auto</code></td><td>Switch the mode.</td></tr>
+          <tr><td><code>/opus</code> <code>/sonnet</code> <code>/haiku</code></td><td>Switch the model.</td></tr>
+          <tr><td><code>/uso</code></td><td>Open account and plan usage.</td></tr>
+          <tr><td><code>/contas</code></td><td>Open accounts and connections.</td></tr>
+          <tr><td><code>/nova</code></td><td>Start a new session.</td></tr>
+          <tr><td><code>/compact</code></td><td>Summarize the conversation to free up context.</td></tr>
+          <tr><td><code>/note</code></td><td>Load the open Note page into the conversation.</td></tr>
+          <tr><td><code>/atalhos</code></td><td>Show the keyboard shortcuts.</td></tr>
+        </table>
+        <p>Commands and skills from your project's <code>.claude/commands</code> and <code>.claude/skills</code> folders show up in the same menu.</p>
+      </section>
+
+      <section id="projects">
+        <span class="sub">Talk to the agent</span>
+        <h2>Projects and sessions</h2>
+        <p>Each project folder can hold as many sessions as you like, each with its own conversation, account, mode and terminal. Switch with the sidebar, with <kbd>Ctrl</kbd><i>+</i><kbd>1</kbd> to <kbd>9</kbd>, or start a new one with <kbd>Ctrl</kbd><i>+</i><kbd>T</kbd>. The <b>…</b> menu on a session renames or removes it.</p>
+        <h3>Quick project switcher</h3>
+        <p>Click the folder and project name in the title bar to see the projects you already opened, most recent first. Pick one to go straight back to the last session you used there, with its Git branch, file tree, documents and panels.</p>
+        <figure>
+          <div class="moldura"><img src="assets/tutorial/project-switcher.webp" alt="Project switcher listing aurora-shop, pixel-blog, terra-app and lumen-api" loading="lazy" width="1600" height="1000"></div>
+        </figure>
+        <p>The menu also has <b>Open another folder…</b>, <b>New session in this project</b>, <b>Show folder in Explorer</b> and <b>Copy path</b>. With more than six projects a search box appears.</p>
+      </section>
+
+      <section id="terminal">
+        <span class="sub">Work on the project</span>
+        <h2>Terminal</h2>
+        <p>Every session has its own terminal, opened in the project folder (<kbd>Ctrl</kbd><i>+</i><kbd>`</kbd>). It uses PowerShell 7 when you have it, so a prompt styled with oh-my-posh looks the way you set it up, and falls back to Windows PowerShell otherwise.</p>
+        <figure>
+          <div class="moldura"><img src="assets/tutorial/app-chat.webp" alt="Terminal on the right showing git log and a passing test run" loading="lazy" width="1600" height="1000"></div>
+        </figure>
+        <ul>
+          <li>The colors follow your theme, and you can pick the font with the button in the corner of the terminal.</li>
+          <li>When the agent runs a command it types it in this same terminal, so you see exactly what it sees.</li>
+        </ul>
+      </section>
+
+      <section id="files">
+        <span class="sub">Work on the project</span>
+        <h2>Files and Documents</h2>
+        <p><b>Files</b> (<kbd>Ctrl</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>E</kbd>) is the project tree. Use the search box to find a file or folder, the arrows to expand or collapse everything, and the colored dots to spot files changed in Git.</p>
+        <figure>
+          <div class="moldura"><img src="assets/tutorial/tree.webp" alt="Project file tree with Git change markers" loading="lazy" width="1600" height="1000"></div>
+        </figure>
+        <p><b>Documents</b> (<kbd>Ctrl</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>D</kbd>) is a tabbed viewer. Anything you open becomes a tab: a file from the tree, a path clicked in the chat, or a <code>.md</code> the agent just wrote. Markdown renders formatted; click <b>View text</b> <span class="ui">Ver texto</span> for the raw source.</p>
+        <figure>
+          <div class="moldura"><img src="assets/tutorial/docs.webp" alt="Documents panel with several tabs and a formatted changelog" loading="lazy" width="1600" height="1000"></div>
+        </figure>
+        <ul>
+          <li>Close a tab with the <b>×</b> or the middle mouse button. Tabs with the same name show their folder too.</li>
+          <li>Zoom with the <b>−</b> and <b>+</b> buttons, and search inside the file with <kbd>Ctrl</kbd><i>+</i><kbd>F</kbd>.</li>
+          <li>Open tabs are remembered per project, even after you restart the app.</li>
+        </ul>
+      </section>
+
+      <section id="preview">
+        <span class="sub">Work on the project</span>
+        <h2>Preview and Browser</h2>
+        <p><b>Preview</b> (<kbd>Ctrl</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>V</kbd>) shows the project's HTML pages next to the chat, in an isolated environment, so you can check a change while the agent works. Pick a page from the list, refresh it, zoom, and choose a screen size (responsive, phone, tablet or desktop).</p>
+        <figure>
+          <div class="moldura"><img src="assets/tutorial/preview.webp" alt="Preview of an online store page next to the conversation" loading="lazy" width="1600" height="1000"></div>
+        </figure>
+        <p><b>Browser</b> (<kbd>Ctrl</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>B</kbd>) is a real built-in browser with an address bar, back, forward and reload. It keeps its own logins and reopens on the last page you visited. The agent can open a page, read its text and even look at a screenshot of it, which helps with research or checking a deployed site.</p>
+      </section>
+
+      <section id="git">
+        <span class="sub">Work on the project</span>
+        <h2>Git and worktrees</h2>
+        <p>The Git panel (<kbd>Ctrl</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>G</kbd>) explains Git in plain language.</p>
+        <figure>
+          <div class="moldura"><img src="assets/tutorial/git.webp" alt="Git panel with changed files, branches and worktrees" loading="lazy" width="1600" height="1000"></div>
+        </figure>
+        <ol>
+          <li><b>Changes</b> lists every file that changed (changed, new, deleted).</li>
+          <li>Write a short message, or click <b>Ask the agent for a message</b> <span class="ui">Pedir mensagem ao agente</span> and let it describe the change for you.</li>
+          <li>Click <b>Commit</b> <span class="ui">Registrar</span> to save the changes. <b>Check</b> <span class="ui">Verificar</span>, <b>Pull</b> <span class="ui">Atualizar</span> and <b>Push</b> <span class="ui">Enviar</span> sit at the top.</li>
+          <li>Want a second opinion first? Click <b>Ask for a review</b> <span class="ui">Pedir revisão</span>.</li>
+        </ol>
+        <h3>Branches and worktrees</h3>
+        <p>Create and switch branches in <b>Branches</b> <span class="ui">Ramos</span>. A <b>worktree</b> is a parallel copy of the project on its own branch: use <b>New session in worktree</b> to let an agent try something without touching your main folder, then open, merge or remove it from the list. A new worktree starts from the last commit, so uncommitted changes do not travel with it.</p>
+      </section>
+
+      <section id="note">
+        <span class="sub">Think and organize</span>
+        <h2>Note</h2>
+        <p>Note (<kbd>Ctrl</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>N</kbd>) is a notebook of pages, in the spirit of Notion. Pages are plain Markdown files in a <code>notas</code> folder inside the project (you can choose another folder), so any editor can open them.</p>
+        <figure>
+          <div class="moldura"><img src="assets/tutorial/note.webp" alt="Note with a Roadmap page and a checklist" loading="lazy" width="1600" height="1000"></div>
+        </figure>
+        <ul>
+          <li>Hover the sidebar icon to see the page list, or click it to pin the list beside the page. <kbd>Ctrl</kbd><i>+</i><kbd>K</kbd> searches all notes.</li>
+          <li>Type <code>/</code> in a page for headings, lists, tasks, tables, code blocks, images and embeds. Code blocks have a language picker and a copy button.</li>
+          <li>Paste a link and choose how to insert it: a mention, a bookmark card or plain text.</li>
+          <li>Open pages in tabs with <kbd>Ctrl</kbd><i>+</i>click. Drag pages or blocks to reorder them or drop them inside another page.</li>
+          <li>Use <code>/note</code> in the chat to hand the open page to the agent.</li>
+        </ul>
+        <div class="callout warn"><p>If the notes folder is inside a Git repository, Note offers <b>Hide from Git on this computer</b> so your notes do not show up as changes.</p></div>
+        <figure>
+          <div class="moldura"><img src="assets/tutorial/note-meeting.webp" alt="A meeting notes page with a code block" loading="lazy" width="1600" height="1000"></div>
+        </figure>
+      </section>
+
+      <section id="brain">
+        <span class="sub">Think and organize</span>
+        <h2>Brain</h2>
+        <p>Brain (<kbd>Ctrl</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>M</kbd>) is a memory for the project, kept as plain files in a <code>brain</code> folder. Whoever arrives later, person or agent, can see what was decided and what is left.</p>
+        <figure>
+          <div class="moldura"><img src="assets/tutorial/brain.webp" alt="Brain task board with Ideas, To do and In progress columns" loading="lazy" width="1600" height="1000"></div>
+        </figure>
+        <ul>
+          <li><b>Board</b> <span class="ui">Quadro</span>: cards in five columns (Ideas, To do, In progress, Testing, Done). It is stored in <code>roadmap.md</code>, so edits in either place stay in sync.</li>
+          <li><b>Notes</b> <span class="ui">Notas</span>: the linked notes, with how many links each one has. Link notes together with <code>[[Note name]]</code>.</li>
+          <li><b>Map</b> <span class="ui">Mapa</span>: a graph where each dot is a note and each line is a link.</li>
+        </ul>
+        <figure>
+          <div class="moldura"><img src="assets/tutorial/brain-map.webp" alt="Brain map showing linked notes as a graph" loading="lazy" width="1600" height="1000"></div>
+        </figure>
+      </section>
+
+      <section id="boss">
+        <span class="sub">Go further</span>
+        <h2>Boss and workers</h2>
+        <p>In Boss mode (<kbd>Ctrl</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>O</kbd>) one session can create <b>workers</b>: other agents, each in its own parallel Git worktree and branch. The main agent splits the work, follows each worker and merges the results. It only counts something as done when it was verified on disk.</p>
+        <figure>
+          <div class="moldura"><img src="assets/tutorial/boss.webp" alt="Boss panel with the Boss mode checkbox enabled" loading="lazy" width="1600" height="1000"></div>
+        </figure>
+        <ol>
+          <li>Open the Boss panel and tick <b>Boss mode in this session</b>.</li>
+          <li>Ask in the chat, for example: “create two workers, one for the API and one for the tests”.</li>
+          <li>Creating, merging and dismissing workers always ask for your permission.</li>
+        </ol>
+        <p>Each worker is one more agent using your plan, with a maximum of four at the same time. The project needs Git with at least one commit.</p>
+      </section>
+
+      <section id="connectors">
+        <span class="sub">Go further</span>
+        <h2>Connectors</h2>
+        <p>A connector is a program that gives the agent extra tools, such as reading Notion or posting to Slack. Open the panel with <kbd>Ctrl</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>X</kbd>.</p>
+        <figure>
+          <div class="moldura"><img src="assets/tutorial/connectors.webp" alt="Connectors panel listing Notion, Slack and Jira" loading="lazy" width="1600" height="1000"></div>
+        </figure>
+        <ol>
+          <li>Click <b>+ New connector</b> <span class="ui">Novo conector</span> and start from a template (Notion, Slack or Jira) or fill in a local command or an internet address.</li>
+          <li>Reference secrets from the <a href="#vault">vault</a> as <code>${NAME}</code>, never as plain text.</li>
+          <li>Choose where it is on: in all projects, or per project (always on, always off, or follow the global setting).</li>
+          <li>Keep <b>Ask before each use</b> <span class="ui">Perguntar antes de cada uso</span> if you want to approve every call.</li>
+        </ol>
+        <p>Changes apply from the next message.</p>
+      </section>
+
+      <section id="vault">
+        <span class="sub">Go further</span>
+        <h2>Secrets vault</h2>
+        <p>The vault (<kbd>Ctrl</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>K</kbd>) keeps keys and tokens encrypted by Windows on this computer. The agent uses a secret by name (for example <code>$env:STRIPE_TEST_KEY</code>) without ever seeing the value, and any value that appears in a reply is swapped for <code>[secret NAME]</code>.</p>
+        <figure>
+          <div class="moldura"><img src="assets/tutorial/vault.webp" alt="Vault listing three secrets with hidden values" loading="lazy" width="1600" height="1000"></div>
+          <figcaption>Values are hidden. Only the name and the length are shown. All values in this demo are fake.</figcaption>
+        </figure>
+        <ol>
+          <li>Click <b>+ New secret</b> <span class="ui">Novo segredo</span>, give it a name (for example <code>GITHUB_TOKEN</code>), the value, and a note about what it is for.</li>
+          <li>Secrets are <b>blocked by default</b> in each project. Release one with <b>In all sessions</b> or with the per-project setting.</li>
+          <li>Use <b>Replace value</b> <span class="ui">Trocar valor</span> to rotate a key.</li>
+        </ol>
+        <p>Changes apply to new sessions and new terminals.</p>
+      </section>
+
+      <section id="accounts">
+        <span class="sub">Make it yours</span>
+        <h2>Accounts and usage</h2>
+        <p>You can sign in with more than one Claude account and run them side by side. <b>Accounts</b> <span class="ui">Contas</span> opens the list: add an account, rename it, pick its color and choose the default for new sessions. Each session keeps the account it started with.</p>
+        <ul>
+          <li>To add a different account, type its e-mail next to <b>Sign in</b> <span class="ui">Entrar</span>. The app opens a clean login window, so your browser does not authorize the wrong account by itself.</li>
+          <li>Tick <b>Paint the message box with the account color</b> to tell sessions apart at a glance.</li>
+          <li>The <b>Account and usage</b> <span class="ui">Conta e uso</span> section in the sidebar shows your plan limits (5-hour session and week), the context used by this session, the model and an estimated cost.</li>
+        </ul>
+      </section>
+
+      <section id="themes">
+        <span class="sub">Make it yours</span>
+        <h2>Themes and settings</h2>
+        <p>Click <b>Themes</b> <span class="ui">Temas</span> in the sidebar to pick from 18 themes, in dark and light versions: Everforest (including a clean version without divider lines), Claude, GitHub, One Dark Pro, Dracula, Tokyo Night, Catppuccin, Solarized, Monokai, Nord and more. “Automatic” follows Windows.</p>
+        <figure>
+          <div class="moldura"><img src="assets/tutorial/themes-menu.webp" alt="Theme menu listing dark and light themes" loading="lazy" width="1600" height="1000"></div>
+        </figure>
+        <ul>
+          <li><b>New theme…</b> opens an editor with color pickers and a live preview. Only a few colors are needed.</li>
+          <li><b>Import theme (.json)…</b> loads a theme file, and <b>Open the themes folder</b> shows where yours are saved.</li>
+        </ul>
+        <h3>Settings</h3>
+        <p>Open <b>Settings</b> <span class="ui">Configurações</span> (<kbd>Ctrl</kbd><i>+</i><kbd>,</kbd>).</p>
+        <figure>
+          <div class="moldura"><img src="assets/tutorial/settings.webp" alt="Settings window with screen profiles and message box options" loading="lazy" width="1600" height="1000"></div>
+        </figure>
+        <ul>
+          <li><b>Screen profiles:</b> save your panel sizes, theme and zooms under a name and switch between layouts in one click. They sync through GitHub too.</li>
+          <li><b>Message box:</b> a glowing gradient border while you type, or the classic single-color border; optionally use the account color.</li>
+          <li><b>While the agent works:</b> the moving dots strip above the message box.</li>
+          <li><b>When a reply finishes:</b> a Windows notification, a sound, and what the window does (nothing, blink in the taskbar, or come to the front).</li>
+          <li><b>Zoom:</b> <kbd>Ctrl</kbd><i>+</i>mouse wheel zooms everything, <kbd>Ctrl</kbd><i>+</i><kbd>0</kbd> resets it.</li>
+        </ul>
+      </section>
+
+      <section id="sync">
+        <span class="sub">Make it yours</span>
+        <h2>Sync with GitHub</h2>
+        <p>Take your look and preferences to another computer. <b>Sync</b> <span class="ui">Sincronizar</span> stores them in a <b>secret GitHub Gist</b> using the GitHub login Git already has on your machine. Nexus Studio never saves that token.</p>
+        <ul>
+          <li><b>What is synced:</b> theme, your custom themes, panel sizes, open panel, mode, model, effort, zoom, Brain view, terminal font and screen profiles.</li>
+          <li><b>What never leaves the machine:</b> accounts, the vault, folder paths and conversation history.</li>
+          <li><b>Download</b> shows what would change, saves a backup copy first and applies only after you confirm.</li>
+          <li><b>Automatic upload</b> is optional and off by default.</li>
+        </ul>
+      </section>
+
+      <section id="updates">
+        <span class="sub">Make it yours</span>
+        <h2>Updates</h2>
+        <p>The app checks for a new version when it starts and every 24 hours, downloads it in the background, verifies its SHA-256 and asks you to restart. Click the version at the bottom left (or <b>Check for updates</b> <span class="ui">Buscar atualizações</span>) to check now, switch to “only when I ask” or turn it off. What changed in each version is shown in the “What's new” window after an update.</p>
+        <div class="callout"><p>Want to see every shortcut at once? Press <kbd>Ctrl</kbd><i>+</i><kbd>K</kbd> then <kbd>Ctrl</kbd><i>+</i><kbd>S</kbd> in the app, or open the <a href="shortcuts.html">shortcuts page</a>.</p></div>
+      </section>
+
+    </div>
+  </div>
+</main>
+
+<footer><div class="wrap">Nexus Studio · Eficaz · Made for Windows · <a href="tutorial.html">Tutorial</a> · <a href="shortcuts.html">Shortcuts</a></div></footer>
+</body></html>

@@ -14,7 +14,7 @@
 <meta property="og:image" content="https://agentecode.github.io/nexus-studio-site/assets/og-image.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 
@@ -25,6 +25,8 @@
       <a href="#recursos">Features</a>
       <a href="#temas">Themes</a>
       <a href="#fluxo">How it works</a>
+      <a href="tutorial.html">Tutorial</a>
+      <a href="shortcuts.html">Shortcuts</a>
       <a class="btn primary" href="#download">Download</a>
     </nav>
   </div>
@@ -38,6 +40,7 @@
     <div class="cta">
       <a class="btn primary" href="#download" id="cta-baixar">Download for Windows</a>
       <a class="btn ghost" href="#recursos">See the features</a>
+      <a class="btn ghost" href="tutorial.html">Read the tutorial</a>
     </div>
     <p class="note" id="nota-versao">Windows 10 or later, 64-bit</p>
     <div class="shot"><img src="assets/screenshots/app.webp" alt="Nexus Studio with a conversation, the terminal beside it and the session list" width="1800" height="1125"></div>
@@ -109,11 +112,12 @@
 
       <div class="rec">
         <div class="rec-txt">
-          <span class="tag">Files</span>
+          <span class="tag">Files and Documents</span>
           <h3>Your project files at hand</h3>
-          <p>Browse folders, open a formatted document and zoom, without switching programs.</p>
+          <p>Browse the project tree with Git markers, and open anything as a tab: files from the tree, paths clicked in the chat, documents the agent just wrote. Tabs are remembered per project.</p>
+          <ul><li>Markdown renders formatted, with zoom and in-file search</li><li>Switch projects from the title bar and land back on your last session</li></ul>
         </div>
-        <div class="moldura"><img src="assets/screenshots/files.webp" alt="Files panel with a README open" loading="lazy" width="1800" height="1125"></div>
+        <div class="moldura"><img src="assets/tutorial/docs.webp" alt="Documents panel with several open tabs and a formatted changelog" loading="lazy" width="1600" height="1000"></div>
       </div>
 
       <div class="cards">
@@ -152,7 +156,7 @@
       <div class="trio">
         <div><h3>1. Ask</h3><p>Pick the project folder, open a session and describe what you need. Drag in images or mention files with @.</p></div>
         <div><h3>2. Follow along</h3><p>See every file created and every command run. Nothing that changes the project runs without your approval, unless you choose Auto mode.</p></div>
-        <div><h3>3. Review and commit</h3><p>Open the preview, review what changed and commit to Git with a message the agent can write for you.</p></div>
+        <div><h3>3. Review and commit</h3><p>Open the preview, review what changed and commit to Git with a message the agent can write for you. <a href="tutorial.html">Follow the full tutorial →</a></p></div>
       </div>
     </div>
   </section>
@@ -170,12 +174,12 @@
           <li><b>Download the installer</b> with the button above and open the file.</li>
           <li><b>If Windows shows "Windows protected your PC":</b> click <b>More info</b> and then <b>Run anyway</b>. This warning is common for new programs that do not yet have a publisher code signature, and it does not mean there is anything wrong with the file.</li>
           <li><b>Follow the installer</b>. When it finishes, open Nexus Studio from the Start menu.</li>
-          <li><b>Sign in</b> under "Contas" (Accounts, bottom left). The app opens your browser so you can authorize.</li>
+          <li><b>Sign in</b> under <b>Accounts</b> (shown as "Contas" in the app, bottom left). The app opens your browser so you can authorize.</li>
         </ol>
         <details>
           <summary>Want to verify the file? (optional)</summary>
           <p>Each release includes a <code>.sha256</code> file next to the installer, on the Release page. To check, open PowerShell in the file folder and run:</p>
-          <div class="code"><button type="button" class="copy">Copiar</button><pre>Get-FileHash .\Nexus-Studio-Setup-VERSAO.exe -Algorithm SHA256</pre></div>
+          <div class="code"><button type="button" class="copy">Copy</button><pre>Get-FileHash .\Nexus-Studio-Setup-VERSION.exe -Algorithm SHA256</pre></div>
           <p>Compare the result with the code in the <code>.sha256</code> file. If they match, the file is the original, unchanged.</p>
         </details>
         <details>
@@ -187,7 +191,7 @@
   </section>
 </main>
 
-<footer><div class="wrap">Nexus Studio · Eficaz · Made for Windows</div></footer>
+<footer><div class="wrap">Nexus Studio · Eficaz · Made for Windows · <a href="tutorial.html">Tutorial</a> · <a href="shortcuts.html">Shortcuts</a></div></footer>
 
 <script>
 (function () {
@@ -220,7 +224,7 @@
   document.querySelectorAll('.copy').forEach(function (b) {
     b.addEventListener('click', function () {
       navigator.clipboard.writeText(b.parentElement.querySelector('pre').textContent).then(function () {
-        b.textContent = 'Copiado'; setTimeout(function () { b.textContent = 'Copiar'; }, 1500);
+        b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 1500);
       });
     });
   });

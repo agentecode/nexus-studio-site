@@ -110,3 +110,53 @@ footer { border-top: 1px solid var(--line); padding: 28px 0; text-align: center;
   .nav nav a:not(.btn) { display: none; }
   section { padding: 56px 0; }
 }
+
+/* Tutorial e atalhos */
+.nav nav a.on { color: var(--fg); font-weight: 600; }
+.pg-head { text-align: center; padding: 56px 24px 8px; }
+.pg-head h1 { font-size: clamp(30px, 5vw, 46px); margin: 14px 0 10px; letter-spacing: -.8px; }
+.pg-head p { color: var(--fg-2); max-width: 680px; margin: 0 auto; font-size: 18px; }
+.doc { display: grid; grid-template-columns: 250px 1fr; gap: 56px; padding-top: 40px; padding-bottom: 80px; align-items: start; }
+.toc { position: sticky; top: 84px; max-height: calc(100vh - 110px); overflow-y: auto; border-left: 1px solid var(--line); padding-left: 16px; font-size: 14px; }
+.toc b { display: block; margin: 14px 0 6px; font-size: 12px; letter-spacing: .6px; text-transform: uppercase; color: var(--grey); }
+.toc b:first-child { margin-top: 0; }
+.toc a { display: block; color: var(--fg-2); text-decoration: none; padding: 3px 0; }
+.toc a:hover { color: var(--green); }
+.doc-body section { padding: 0; margin: 0 0 64px; }
+.doc-body h2 { font-size: 30px; margin: 0 0 6px; letter-spacing: -.5px; }
+.doc-body h3 { font-size: 19px; margin: 26px 0 6px; color: var(--fg); }
+.doc-body p, .doc-body li { color: var(--fg-2); font-size: 16.5px; }
+.doc-body ol, .doc-body ul { padding-left: 22px; }
+.doc-body li { margin: 6px 0; }
+.doc-body li::marker { color: var(--green); }
+.doc-body li b, .doc-body p b { color: var(--fg); }
+.doc-body figure { margin: 22px 0; }
+.doc-body figure .moldura img { width: 100%; }
+.doc-body figcaption { color: var(--grey); font-size: 13.5px; margin-top: 8px; text-align: center; }
+.doc-body .sub { color: var(--aqua); font-size: 13px; font-weight: 600; letter-spacing: .6px; text-transform: uppercase; }
+.callout { background: var(--bg-1); border: 1px solid var(--line); border-left: 4px solid var(--green); border-radius: 12px; padding: 12px 16px; margin: 18px 0; }
+.callout p { margin: 0; }
+.callout.warn { border-left-color: var(--orange); }
+kbd { display: inline-block; font: 600 12.5px/1 Consolas, "Cascadia Mono", monospace; background: var(--bg-2); color: var(--fg); border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 6px; padding: 4px 7px; }
+.ui { display: inline-block; font-size: .86em; font-style: italic; color: var(--yellow); background: var(--bg-2); padding: 0 6px; border-radius: 6px; white-space: nowrap; }
+.doc-body table { border-collapse: collapse; width: 100%; margin: 14px 0; font-size: 15px; }
+.doc-body th, .doc-body td { border: 1px solid var(--line); padding: 8px 12px; text-align: left; color: var(--fg-2); }
+.doc-body th { background: var(--bg-1); color: var(--fg); }
+.langnote { max-width: 760px; margin: 22px auto 0; }
+.atalhos { border: 1px solid var(--line); border-radius: var(--raio); overflow: hidden; margin-bottom: 38px; }
+.atalho { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 11px 18px; border-top: 1px solid var(--line); background: var(--bg-1); }
+.atalho:first-child { border-top: 0; }
+.atalho .acao { color: var(--fg); }
+.atalho .teclas { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 5px; color: var(--grey); font-size: 13px; text-align: right; }
+.atalho .teclas i { font-style: normal; margin: 0 1px; }
+.atalho .then, .atalho .or { color: var(--grey); font-size: 12.5px; }
+.atalho .txt { color: var(--fg-2); }
+.short-wrap { max-width: 900px; margin: 0 auto; padding: 36px 24px 80px; }
+.short-wrap h2 { font-size: 22px; margin: 34px 0 12px; color: var(--green); }
+.filtro { width: 100%; padding: 12px 18px; border-radius: 999px; border: 1px solid var(--line); background: var(--bg-1); color: var(--fg); font: inherit; margin-bottom: 8px; }
+@media (max-width: 860px) {
+  .doc { grid-template-columns: 1fr; gap: 24px; }
+  .toc { position: static; max-height: none; border-left: 0; padding-left: 0; }
+  .atalho { flex-direction: column; align-items: flex-start; gap: 8px; }
+  .atalho .teclas { justify-content: flex-start; text-align: left; }
+}
