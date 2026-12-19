@@ -14,7 +14,7 @@
 <meta property="og:image" content="https://agentecode.github.io/nexus-studio-site/assets/og-image.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 
@@ -22,6 +22,7 @@
   <div class="wrap">
     <a class="brand" href="#"><img src="assets/logo.png" alt="" width="34" height="34">Nexus Studio</a>
     <nav>
+      <a href="#porque">Why Nexus</a>
       <a href="#recursos">Features</a>
       <a href="#temas">Themes</a>
       <a href="#fluxo">How it works</a>
@@ -45,6 +46,23 @@
     <p class="note" id="nota-versao">Windows 10 or later, 64-bit</p>
     <div class="shot"><img src="assets/screenshots/app.webp" alt="Nexus Studio with a conversation, the terminal beside it and the session list" width="1800" height="1125"></div>
   </div>
+
+  <section class="alt" id="porque">
+    <div class="wrap">
+      <div class="sec-head"><h2>The problems it solves</h2><p>Working with AI agents on a real project usually means a pile of windows, blind trust and lost context. Nexus Studio fixes that at the root. Juggling accounts is only one small piece.</p></div>
+      <div class="why">
+        <div class="why-item"><span class="dor">The problem</span><h3>You cannot see what the agent is doing</h3><p class="sol"><b>Nexus Studio:</b> every file created and every command run is a card you can open. Pick Manual, Accept edits, Plan or Auto, and approve risky steps in place.</p></div>
+        <div class="why-item"><span class="dor">The problem</span><h3>Chat, terminal, browser, Git and notes live in five places</h3><p class="sol"><b>Nexus Studio:</b> one window with the conversation, a terminal per session, preview, built-in browser, files, Git and notes side by side.</p></div>
+        <div class="why-item"><span class="dor">The problem</span><h3>Every new session starts from zero</h3><p class="sol"><b>Nexus Studio:</b> Brain and Note keep decisions, a task board and linked pages as plain files in your project. Whoever opens it next, person or agent, picks up where you left off.</p></div>
+        <div class="why-item"><span class="dor">The problem</span><h3>Big tasks collide when agents share one folder</h3><p class="sol"><b>Nexus Studio:</b> Boss mode splits the work among workers, each in its own Git worktree and branch, and only counts what was verified on disk as done.</p></div>
+        <div class="why-item"><span class="dor">The problem</span><h3>API keys end up in prompts and chat logs</h3><p class="sol"><b>Nexus Studio:</b> the vault encrypts secrets with Windows. The agent uses a key by name and never sees its value, and any value that slips into a reply is masked.</p></div>
+        <div class="why-item"><span class="dor">The problem</span><h3>Git feels like a wall of commands</h3><p class="sol"><b>Nexus Studio:</b> plain-language Git. See what changed, let the agent write the commit message, ask for a review, and try risky ideas in a parallel worktree.</p></div>
+        <div class="why-item"><span class="dor">The problem</span><h3>Connecting tools means trusting them blindly</h3><p class="sol"><b>Nexus Studio:</b> connectors like Notion, Slack and Jira are switched on per project, and the agent asks before each use.</p></div>
+        <div class="why-item"><span class="dor">The problem</span><h3>Jumping between projects loses your place</h3><p class="sol"><b>Nexus Studio:</b> click the project name to switch. You land on your last session there, with its branch, files, documents and panels. And yes, several Claude accounts side by side, one per session.</p></div>
+      </div>
+      <p class="why-cta"><a class="btn ghost" href="tutorial.html">See each one in the tutorial</a></p>
+    </div>
+  </section>
 
   <section id="recursos">
     <div class="wrap">
@@ -112,6 +130,16 @@
 
       <div class="rec">
         <div class="rec-txt">
+          <span class="tag">Solution explorer</span>
+          <h3>Visual Studio style, without Visual Studio</h3>
+          <p>Open a project with a <code>.sln</code> or <code>.slnx</code> file and the file panel shows the solution itself: solution folders, projects and solution items, even for solutions with dozens of projects. Search them, expand them and open any file as a tab.</p>
+          <ul><li>Switch to the plain folder tree with one click</li><li>Git change markers on every file</li></ul>
+        </div>
+        <div class="moldura"><img src="assets/tutorial/solution.webp" alt="Solution tab listing a solution with 11 projects grouped in folders" loading="lazy" width="1600" height="1000"></div>
+      </div>
+
+      <div class="rec inv">
+        <div class="rec-txt">
           <span class="tag">Files and Documents</span>
           <h3>Your project files at hand</h3>
           <p>Browse the project tree with Git markers, and open anything as a tab: files from the tree, paths clicked in the chat, documents the agent just wrote. Tabs are remembered per project.</p>
@@ -120,8 +148,19 @@
         <div class="moldura"><img src="assets/tutorial/docs.webp" alt="Documents panel with several open tabs and a formatted changelog" loading="lazy" width="1600" height="1000"></div>
       </div>
 
+      <div class="rec">
+        <div class="rec-txt">
+          <span class="tag">Accounts and usage</span>
+          <h3>Several Claude accounts, always in view</h3>
+          <p>Sign in with as many accounts as you need, give each a name and a color, and choose which one each session uses. Your plan limits for the 5-hour window and the week stay visible in the sidebar.</p>
+          <ul><li>A clean login window, so the browser never authorizes the wrong account</li><li>Optional message box color per account</li></ul>
+        </div>
+        <div class="moldura"><img src="assets/tutorial/accounts.webp" alt="Accounts window with three Claude accounts" loading="lazy" width="1600" height="1000"></div>
+      </div>
+
       <div class="cards">
-        <div class="card"><span class="ic">👥</span><h3>Multiple accounts side by side</h3><p>Each session uses the account you choose, with a color to tell them apart. Plan usage and context are always in view.</p></div>
+        <div class="card"><span class="ic">⌨️</span><h3>Keyboard shortcuts</h3><p>Every panel, session and mode has a shortcut. Press Ctrl+K then Ctrl+S to see them all, or <a href="shortcuts.html">browse the list</a>.</p></div>
+        <div class="card"><span class="ic">🖥️</span><h3>Screen profiles and settings</h3><p>Save panel sizes, theme and zoom as a named profile and switch layouts in one click. Choose the message box style and what happens when a reply finishes.</p></div>
         <div class="card"><span class="ic">🔑</span><h3>Secrets vault</h3><p>Keys encrypted by Windows and released per project. The agent uses the value without ever seeing it, and it never shows in the chat.</p></div>
         <div class="card"><span class="ic">🤝</span><h3>Boss and workers</h3><p>A main agent splits the work among helpers in separate worktrees and only counts what was verified on disk as done.</p></div>
         <div class="card"><span class="ic">⚡</span><h3>Connectors</h3><p>Plug in external tools (Notion, Slack, Jira and more) per project. The agent asks before each use.</p></div>

@@ -160,3 +160,12 @@ kbd { display: inline-block; font: 600 12.5px/1 Consolas, "Cascadia Mono", monos
   .atalho { flex-direction: column; align-items: flex-start; gap: 8px; }
   .atalho .teclas { justify-content: flex-start; text-align: left; }
 }
+
+/* Por que o Nexus */
+.why { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 18px; }
+.why-item { background: var(--bg-1); border: 1px solid var(--line); border-radius: var(--raio); padding: 22px; border-top: 3px solid var(--green); }
+.why-item .dor { color: var(--orange); font-size: 12px; font-weight: 700; letter-spacing: .6px; text-transform: uppercase; }
+.why-item h3 { margin: 6px 0 10px; font-size: 19px; line-height: 1.3; }
+.why-item .sol { margin: 0; color: var(--fg-2); font-size: 15.5px; }
+.why-item .sol b { color: var(--green); }
+.why-cta { text-align: center; margin: 34px 0 0; }

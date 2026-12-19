@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://agentecode.github.io/nexus-studio-site/assets/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 
@@ -197,6 +197,12 @@
         <figure>
           <div class="moldura"><img src="assets/tutorial/tree.webp" alt="Project file tree with Git change markers" loading="lazy" width="1600" height="1000"></div>
         </figure>
+        <h3>Solution view, like Visual Studio</h3>
+        <p>If the project has a <code>.sln</code> or <code>.slnx</code> file, the panel opens on the <b>Solution</b> <span class="ui">Solução</span> tab: the solution's own structure, with its solution folders, projects and solution items, exactly as Visual Studio shows it. Switch to <b>Files</b> <span class="ui">Arquivos</span> for the plain folder tree.</p>
+        <figure>
+          <div class="moldura"><img src="assets/tutorial/solution.webp" alt="Solution tab listing a solution with 11 projects grouped in Core, Fiscal, Gateway and Host folders" loading="lazy" width="1600" height="1000"></div>
+          <figcaption>A demo solution with 11 projects. Expand a project to see its files; click a file to open it in Documents.</figcaption>
+        </figure>
         <p><b>Documents</b> (<kbd>Ctrl</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>D</kbd>) is a tabbed viewer. Anything you open becomes a tab: a file from the tree, a path clicked in the chat, or a <code>.md</code> the agent just wrote. Markdown renders formatted; click <b>View text</b> <span class="ui">Ver texto</span> for the raw source.</p>
         <figure>
           <div class="moldura"><img src="assets/tutorial/docs.webp" alt="Documents panel with several tabs and a formatted changelog" loading="lazy" width="1600" height="1000"></div>
@@ -322,12 +328,20 @@
       <section id="accounts">
         <span class="sub">Make it yours</span>
         <h2>Accounts and usage</h2>
+        <figure>
+          <div class="moldura"><img src="assets/tutorial/accounts.webp" alt="Accounts and connections window listing three Claude accounts with colors, one marked as default" loading="lazy" width="1600" height="1000"></div>
+          <figcaption>Three accounts side by side. All names and e-mails here are fictional.</figcaption>
+        </figure>
         <p>You can sign in with more than one Claude account and run them side by side. <b>Accounts</b> <span class="ui">Contas</span> opens the list: add an account, rename it, pick its color and choose the default for new sessions. Each session keeps the account it started with.</p>
         <ul>
           <li>To add a different account, type its e-mail next to <b>Sign in</b> <span class="ui">Entrar</span>. The app opens a clean login window, so your browser does not authorize the wrong account by itself.</li>
           <li>Tick <b>Paint the message box with the account color</b> to tell sessions apart at a glance.</li>
           <li>The <b>Account and usage</b> <span class="ui">Conta e uso</span> section in the sidebar shows your plan limits (5-hour session and week), the context used by this session, the model and an estimated cost.</li>
         </ul>
+        <figure>
+          <div class="moldura"><img src="assets/tutorial/usage.webp" alt="Sidebar showing plan usage bars for the 5-hour session and the week" loading="lazy" width="1600" height="1000"></div>
+          <figcaption>Plan usage in the sidebar, and again in the header of the conversation.</figcaption>
+        </figure>
       </section>
 
       <section id="themes">
@@ -358,7 +372,7 @@
       <section id="sync">
         <span class="sub">Make it yours</span>
         <h2>Sync with GitHub</h2>
-        <p>Take your look and preferences to another computer. <b>Sync</b> <span class="ui">Sincronizar</span> stores them in a <b>secret GitHub Gist</b> using the GitHub login Git already has on your machine. Nexus Studio never saves that token.</p>
+        <p>Take your look and preferences to another computer. <b>Sync</b> <span class="ui">Sincronizar</span> stores them in a <b>secret GitHub Gist</b> using the GitHub login Git already has on your machine. Nexus Studio never saves that token. Once connected, your GitHub photo and login replace the label on the sidebar button.</p>
         <ul>
           <li><b>What is synced:</b> theme, your custom themes, panel sizes, open panel, mode, model, effort, zoom, Brain view, terminal font and screen profiles.</li>
           <li><b>What never leaves the machine:</b> accounts, the vault, folder paths and conversation history.</li>
