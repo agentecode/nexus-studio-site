@@ -212,6 +212,11 @@
           <li>Zoom with the <b>−</b> and <b>+</b> buttons, and search inside the file with <kbd>Ctrl</kbd><i>+</i><kbd>F</kbd>.</li>
           <li>Open tabs are remembered per project, even after you restart the app.</li>
         </ul>
+        <h3>Code with colors and line numbers</h3>
+        <p>Code files open <b>colored by their extension</b> (C#, TypeScript, JavaScript, JSON, XML, SQL, Python and many more), with line numbers on the left. Function calls and types are highlighted too, as in Note. Very large files and unknown extensions open as plain text.</p>
+        <figure>
+          <div class="moldura"><img src="assets/tutorial/code-docs.webp" alt="A C# file open in Documents with syntax colors and line numbers" loading="lazy" width="1600" height="1000"></div>
+        </figure>
       </section>
 
       <section id="preview">
@@ -254,6 +259,19 @@
           <li>Paste a link and choose how to insert it: a mention, a bookmark card or plain text.</li>
           <li>Open pages in tabs with <kbd>Ctrl</kbd><i>+</i>click. Drag pages or blocks to reorder them or drop them inside another page.</li>
           <li>Use <code>/note</code> in the chat to hand the open page to the agent.</li>
+        </ul>
+        <h3>Let the agent work in your notes</h3>
+        <p>The agent can see the whole page tree of the project and work on it for you: read and search pages, create pages and subpages, write or append text, move and rename pages, set icons and move pages to the trash. Just ask in the chat, for example <i>"add a Phase 4 page under Roadmap and move the meeting notes into it"</i>.</p>
+        <ul>
+          <li>Every action shows up as a card. Reading is free; changes follow your permission mode (Manual asks first), and deleting always asks.</li>
+          <li>The page list and the open page refresh by themselves. Text you typed and have not saved yet is never overwritten.</li>
+        </ul>
+        <h3>Sync your notes with GitHub</h3>
+        <p>Open the page list and choose <b>Sync with GitHub…</b> <span class="ui">Sincronizar com o GitHub…</span>. Nexus Studio can create a <b>private repository</b> in your account (the name comes from the notebook) or use one you already have. It uses the GitHub login of this machine's Git and never stores the token.</p>
+        <ul>
+          <li><b>Sync</b> sends what changed here and brings what changed there. If the same page changed on both sides, your version stays and the other is saved beside it as <i>Page (conflict …)</i>, so nothing is lost.</li>
+          <li><b>Auto</b> (asks for confirmation) syncs every 90 seconds, even with the panel closed.</li>
+          <li>On another computer, paste the repository address and choose <b>Download the notebook</b>: the app keeps its own copy, so you never pick or manage a folder.</li>
         </ul>
         <div class="callout warn"><p>If the notes folder is inside a Git repository, Note offers <b>Hide from Git on this computer</b> so your notes do not show up as changes.</p></div>
         <figure>
@@ -336,6 +354,7 @@
         <ul>
           <li>To add a different account, type its e-mail next to <b>Sign in</b> <span class="ui">Entrar</span>. The app opens a clean login window, so your browser does not authorize the wrong account by itself.</li>
           <li>Tick <b>Paint the message box with the account color</b> to tell sessions apart at a glance.</li>
+          <li>The refresh button in the section header checks your plan usage right now.</li>
           <li>The <b>Account and usage</b> <span class="ui">Conta e uso</span> section in the sidebar shows your plan limits (5-hour session and week), the context used by this session, the model and an estimated cost.</li>
         </ul>
         <figure>
