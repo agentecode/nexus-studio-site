@@ -169,3 +169,11 @@ kbd { display: inline-block; font: 600 12.5px/1 Consolas, "Cascadia Mono", monos
 .why-item .sol { margin: 0; color: var(--fg-2); font-size: 15.5px; }
 .why-item .sol b { color: var(--green); }
 .why-cta { text-align: center; margin: 34px 0 0; }
+
+/* Ampliar capturas */
+img.zoomable { cursor: zoom-in; }
+.zoom { position: fixed; inset: 0; z-index: 100; background: rgba(20, 24, 26, .94); display: flex; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out; overflow: auto; }
+.zoom[hidden] { display: none; }
+.zoom img { max-width: none; width: min(1600px, 96vw); height: auto; border-radius: 8px; box-shadow: 0 10px 40px rgba(0,0,0,.5); margin: auto; }
+.zoom-x { position: fixed; top: 14px; right: 18px; font-size: 34px; line-height: 1; background: none; border: 0; color: #d3c6aa; cursor: pointer; }
+body.zoom-on { overflow: hidden; }
