@@ -51,6 +51,7 @@
       <b>Work on the project</b>
       <a href="#terminal">Terminal</a>
       <a href="#files">Files and Documents</a>
+      <a href="#changes">Agent changes</a>
       <a href="#preview">Preview and Browser</a>
       <a href="#git">Git and worktrees</a>
       <b>Think and organize</b>
@@ -115,16 +116,22 @@
         <h3>Give the agent more to work with</h3>
         <ul>
           <li><b>Mention files</b> by typing <code>@</code> and picking from the list.</li>
-          <li><b>Attach images</b> by pasting (<kbd>Ctrl</kbd><i>+</i><kbd>V</kbd>), dragging them in, or using the <b>+</b> button: up to 5 images, 5 MB each.</li>
+          <li><b>Attach images</b> by pasting (<kbd>Ctrl</kbd><i>+</i><kbd>V</kbd>), dragging them in, or using the <b>+</b> button: up to 5 images, 5 MB each. Click a thumbnail, in the message box or in the conversation, to see it full size: <kbd>Esc</kbd> closes it and the arrow keys move between images.</li>
           <li><b>Click a file path</b> in an answer to open it in <a href="#files">Documents</a>. <kbd>Ctrl</kbd><i>+</i>click shows it in Explorer.</li>
           <li><b>Queue a message</b> while the agent is working: <kbd>Enter</kbd> sends it right away, <kbd>Ctrl</kbd><i>+</i><kbd>Enter</kbd> puts it in line.</li>
+          <li>The message box <b>grows as you type</b>, up to 10 lines, then scrolls. If you scroll up to read earlier messages, the chat stays where you are instead of jumping down; sending a message or switching session takes you back to the end.</li>
         </ul>
+        <h3>The agent can ask you questions</h3>
+        <p>When the agent needs a decision, a card appears in the chat with the options (pick one or several), an <b>Other answer…</b> field and a <b>Skip</b> button.</p>
+        <h3>Same engine as Claude Code</h3>
+        <p>Nexus Studio runs the Claude Code engine, the newest one found on your machine. The agent has the same tools as Claude Code desktop (editing, search, web pages, subagents and skills) and loads your account's settings, memory and skills. The model and effort you pick in the message box are exactly what runs, and the chat warns you if a different model answered. If a reply ends in an error such as the 5-hour plan limit, the session is released at once and you can continue it on another account.</p>
+        <p>Long names and values fade out at the end instead of wrapping, and a long Git branch name shrinks to fit the options bar (hover it to see the full name).</p>
       </section>
 
       <section id="modes">
         <span class="sub">Talk to the agent</span>
         <h2>Modes and permissions</h2>
-        <p>The mode decides how much the agent may do on its own. Click the mode button under the message box, or press <kbd>Shift</kbd><i>+</i><kbd>Tab</kbd> to cycle through them.</p>
+        <p>The mode decides how much the agent may do on its own. The decision is made by the Claude Code engine itself, with the same four modes and the same classifier for Auto as the VS Code extension. Click the mode button under the message box, or press <kbd>Shift</kbd><i>+</i><kbd>Tab</kbd> to cycle through them.</p>
         <figure>
           <div class="moldura"><img src="assets/tutorial/modes.webp" alt="Mode menu with Manual, Accept edits, Plan and Auto, plus the effort slider" loading="lazy" width="1600" height="1000"></div>
         </figure>
@@ -137,7 +144,8 @@
         </table>
         <p>In the same menu, the <b>Effort</b> <span class="ui">Esforço</span> slider sets how hard the agent thinks. The chip at the bottom shows the <b>model</b> for this session.</p>
         <h3>Approving an action</h3>
-        <p>In Manual mode, each risky step stops on a card. <b>Allow</b> <span class="ui">Permitir</span> runs it and <b>Deny</b> <span class="ui">Negar</span> refuses. Open <b>Details</b> first if you want to inspect it.</p>
+        <p>In Manual mode, each risky step stops on a card. <b>Allow</b> <span class="ui">Permitir</span> runs it and <b>Deny</b> <span class="ui">Negar</span> refuses. Open <b>Details</b> first if you want to inspect it. When Claude Code suggests a rule (for example <code>Bash(npm run build)</code>), the card also has <b>Always allow</b> <span class="ui">Permitir sempre</span>: the rule is saved in the project's <code>.claude/settings.local.json</code> and applies to future conversations. Nexus still protects its own things: secret files are never read, nothing is written outside the project, and Note, the terminal, Boss, the browser and connectors follow the app's rules.</p>
+        <p>In Auto the agent does not stop to ask. If the classifier blocks two actions in a row, a permission card appears so you can decide.</p>
         <figure>
           <div class="moldura"><img src="assets/tutorial/permission.webp" alt="A permission card asking to create src/discount.js with Allow and Deny buttons" loading="lazy" width="1600" height="1000"></div>
           <figcaption>The agent is waiting for you to allow “create file”.</figcaption>
@@ -168,7 +176,18 @@
       <section id="projects">
         <span class="sub">Talk to the agent</span>
         <h2>Projects and sessions</h2>
-        <p>Each project folder can hold as many sessions as you like, each with its own conversation, account, mode and terminal. Switch with the sidebar, with <kbd>Ctrl</kbd><i>+</i><kbd>1</kbd> to <kbd>9</kbd>, or start a new one with <kbd>Ctrl</kbd><i>+</i><kbd>T</kbd>. The <b>…</b> menu on a session renames or removes it.</p>
+        <p>Each project folder can hold as many sessions as you like, each with its own conversation, account, mode and terminal. Switch with the sidebar, with <kbd>Ctrl</kbd><i>+</i><kbd>1</kbd> to <kbd>9</kbd>, or start a new one with <kbd>Ctrl</kbd><i>+</i><kbd>T</kbd>. The <b>…</b> menu on a session (or a right-click on a session or folder) renames, exports or removes it.</p>
+        <h3>Reorder, archive and clean up</h3>
+        <ul>
+          <li><b>Drag to reorder.</b> Drag a folder by its title, or a session within its folder. It becomes a card stuck to the mouse while the other items slide to open a gap; <kbd>Esc</kbd> cancels. The order is remembered after you close the app.</li>
+          <li><b>Archive sessions or whole folders.</b> Archived items leave the list and go to the collapsible <b>Archived</b> <span class="ui">Arquivadas</span> section at the bottom of the sidebar, where folders expand to show their sessions. You can unarchive, open, export or delete from there. The conversation that is open cannot be archived.</li>
+          <li>The <b>…</b> menu of the Archived section has <b>Unarchive all</b> and <b>Delete all</b> (this one asks first).</li>
+          <li><b>Archive all</b> and <b>Delete all sessions</b> in a folder's menu ask for confirmation, showing the folder name and how many sessions are affected.</li>
+        </ul>
+        <figure>
+          <div class="moldura"><img src="assets/tutorial/archive.webp" alt="Sidebar with the Archived section open, showing an archived folder with one session" loading="lazy" width="1000" height="800"></div>
+          <figcaption>An archived folder in the Archived section of the sidebar.</figcaption>
+        </figure>
         <h3>Quick project switcher</h3>
         <p>Click the folder and project name in the title bar to see the projects you already opened, most recent first. Pick one to go straight back to the last session you used there, with its Git branch, file tree, documents and panels.</p>
         <figure>
@@ -208,7 +227,7 @@
           <div class="moldura"><img src="assets/tutorial/docs.webp" alt="Documents panel with several tabs and a formatted changelog" loading="lazy" width="1600" height="1000"></div>
         </figure>
         <ul>
-          <li>Close a tab with the <b>×</b> or the middle mouse button. Tabs with the same name show their folder too.</li>
+          <li>Close a tab with the <b>×</b> or the middle mouse button. Right-click a tab for <b>Close other tabs</b>, <b>Close tabs to the right</b> and <b>Close all tabs</b>. Tabs with the same name show their folder too.</li>
           <li>Zoom with the <b>−</b> and <b>+</b> buttons, and search inside the file with <kbd>Ctrl</kbd><i>+</i><kbd>F</kbd>.</li>
           <li>Open tabs are remembered per project, even after you restart the app.</li>
         </ul>
@@ -219,6 +238,18 @@
         </figure>
       </section>
 
+      <section id="changes">
+        <span class="sub">Work on the project</span>
+        <h2>Agent changes</h2>
+        <p>The <b>Changes</b> <span class="ui">Alterações</span> tab shows what the agent changed in each conversation, file by file.</p>
+        <ul>
+          <li>Compare the before and after of each file, and sort the list in 8 different ways.</li>
+          <li>Leave a comment on a line to tell the agent what to adjust.</li>
+          <li>Undo the last round of changes with one click.</li>
+          <li>The session history has a right-click menu to resume a conversation, see its changes, export it to Markdown or delete it.</li>
+        </ul>
+      </section>
+
       <section id="preview">
         <span class="sub">Work on the project</span>
         <h2>Preview and Browser</h2>
@@ -226,7 +257,7 @@
         <figure>
           <div class="moldura"><img src="assets/tutorial/preview.webp" alt="Preview of an online store page next to the conversation" loading="lazy" width="1600" height="1000"></div>
         </figure>
-        <p><b>Browser</b> (<kbd>Ctrl</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>B</kbd>) is a real built-in browser with an address bar, back, forward and reload. It keeps its own logins and reopens on the last page you visited. The agent can open a page, read its text and even look at a screenshot of it, which helps with research or checking a deployed site.</p>
+        <p><b>Browser</b> (<kbd>Ctrl</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>B</kbd>) is a real built-in browser with an address bar, back, forward and reload. It keeps its own logins and reopens on the last page you visited. <kbd>Ctrl</kbd><i>+</i>mouse wheel zooms the page (50% to 300%, also inside embedded frames such as shared claude.ai artifacts), and <kbd>Ctrl</kbd><i>+</i><kbd>+</kbd>, <kbd>Ctrl</kbd><i>+</i><kbd>−</kbd> and <kbd>Ctrl</kbd><i>+</i><kbd>0</kbd> work too. The zoom is saved. The agent can open a page, read its text and even look at a screenshot of it, which helps with research or checking a deployed site.</p>
       </section>
 
       <section id="git">
@@ -355,8 +386,13 @@
           <li>To add a different account, type its e-mail next to <b>Sign in</b> <span class="ui">Entrar</span>. The app opens a clean login window, so your browser does not authorize the wrong account by itself.</li>
           <li>Tick <b>Paint the message box with the account color</b> to tell sessions apart at a glance.</li>
           <li>The refresh button in the section header checks your plan usage right now.</li>
+          <li>In the Accounts window, hover the small chart icon next to an account's name to see that account's name, e-mail, plan and usage (5-hour session and week), with a <b>Refresh</b> button. It does not use your plan.</li>
           <li>The <b>Account and usage</b> <span class="ui">Conta e uso</span> section in the sidebar shows your plan limits (5-hour session and week), the context used by this session, the model and an estimated cost.</li>
         </ul>
+        <figure>
+          <div class="moldura"><img src="assets/tutorial/account-usage.webp" alt="Accounts window with a hover card showing one account's plan and usage" loading="lazy" width="1600" height="1000"></div>
+          <figcaption>Hover the chart icon next to an account name. All names and e-mails here are fictional.</figcaption>
+        </figure>
         <figure>
           <div class="moldura"><img src="assets/tutorial/usage.webp" alt="Sidebar showing plan usage bars for the 5-hour session and the week" loading="lazy" width="1600" height="1000"></div>
           <figcaption>Plan usage in the sidebar, and again in the header of the conversation.</figcaption>
@@ -384,8 +420,21 @@
           <li><b>Message box:</b> a glowing gradient border while you type, or the classic single-color border; optionally use the account color.</li>
           <li><b>While the agent works:</b> the moving dots strip above the message box.</li>
           <li><b>When a reply finishes:</b> a Windows notification, a sound, and what the window does (nothing, blink in the taskbar, or come to the front).</li>
-          <li><b>Zoom:</b> <kbd>Ctrl</kbd><i>+</i>mouse wheel zooms everything, <kbd>Ctrl</kbd><i>+</i><kbd>0</kbd> resets it.</li>
+          <li><b>Zoom:</b> <kbd>Ctrl</kbd><i>+</i>mouse wheel zooms everything, <kbd>Ctrl</kbd><i>+</i><kbd>0</kbd> resets it. Over a text area (chat, Note, Documents, Changes, Preview, Terminal) it zooms only that text, and each area remembers its own zoom.</li>
+          <li><b>Language:</b> English or Portuguese, applied at once and synced through GitHub. The agent answers in the language you choose.</li>
+          <li><b>Agent:</b> <i>Native terminal even with vault secrets</i> is off by default: commands of sessions with released secrets keep going through the Nexus terminal, which hides the values.</li>
         </ul>
+        <h3>Follow from your phone</h3>
+        <p>In Settings, <b>Follow from your phone</b> <span class="ui">Acompanhar pelo celular</span> turns on Claude Code <b>Remote Control</b> for a folder. Pick a Claude account and a folder, click <b>Turn on</b>, and Nexus shows a link: open it on claude.ai/code or find the session <i>Nexus Studio · folder name</i> in the Claude app on your phone. You see and command a Claude Code session working in that folder.</p>
+        <ul>
+          <li>It is a Claude Code session, separate from the conversations in the Nexus panel, and it needs a Claude account (not an API key).</li>
+          <li>Turning it on marks the folder as trusted for that account and makes the sessions on this machine reachable through your Claude account on other devices. Turn it off when you do not need it.</li>
+          <li>If the folder is already served by another terminal, stop that one first.</li>
+        </ul>
+        <figure>
+          <div class="moldura"><img src="assets/tutorial/remote-settings.webp" alt="Settings window with the Follow from your phone block" loading="lazy" width="1600" height="1000"></div>
+          <figcaption>The Follow from your phone block at the end of Settings.</figcaption>
+        </figure>
       </section>
 
       <section id="sync">
@@ -393,7 +442,7 @@
         <h2>Sync with GitHub</h2>
         <p>Take your look and preferences to another computer. <b>Sync</b> <span class="ui">Sincronizar</span> stores them in a <b>secret GitHub Gist</b> using the GitHub login Git already has on your machine. Nexus Studio never saves that token. Once connected, your GitHub photo and login replace the label on the sidebar button.</p>
         <ul>
-          <li><b>What is synced:</b> theme, your custom themes, panel sizes, open panel, mode, model, effort, zoom, Brain view, terminal font and screen profiles.</li>
+          <li><b>What is synced:</b> theme, language, your custom themes, panel sizes, open panel, mode, model, effort, zoom, Brain view, terminal font and screen profiles.</li>
           <li><b>What never leaves the machine:</b> accounts, the vault, folder paths and conversation history.</li>
           <li><b>Download</b> shows what would change, saves a backup copy first and applies only after you confirm.</li>
           <li><b>Automatic upload</b> is optional and off by default.</li>
